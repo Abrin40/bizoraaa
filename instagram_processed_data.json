@@ -1,0 +1,99 @@
+{
+  "metadata": {
+    "source": "Public Instagram profile and Apify collector",
+    "instagram_url": "https://www.instagram.com/dktoyz/",
+    "username": "dktoyz",
+    "scraped_at": "2026-08-21T10:05:01.427050+00:00",
+    "public_data_only": true,
+    "ai_analysis": false
+  },
+  "basic_html_extraction": {
+    "url": "https://www.instagram.com/dktoyz/",
+    "username": "dktoyz",
+    "full_name": "Kids Toys by Priyanka Karuppannan",
+    "followers": "82K",
+    "following": "549",
+    "posts_count": "1,513",
+    "biography": "10k + happy 😃 kids 👶 \n🎒Back to School Essentials 🍴\n🏎️Remote Control Toys 🚔\n🛍️ RETURN GIFTS 🎁\n🌍 Worldwide Delivery ✈️\nResellers are Welcome 🤗",
+    "profile_picture": "https://scontent-maa5-1.cdninstagram.com/v/t51.2885-19/465130897_539647828796240_4374674146704115634_n.jpg?stp=dst-jpg_s100x100_tt6&_nc_cat=104&ccb=7-5&_nc_sid=bf7eb4&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=aH_zawADxwcQ7kNvwHIzCF4&_nc_oc=AdplrPkq5ze2K2YKdoaODF7MrU2MeakidT-CN7l1gLEEahelI92Xi42o5Fe_eLooTYo&_nc_zt=24&_nc_ht=scontent-maa5-1.cdninstagram.com&_nc_ss=7e60f&oh=00_AQGt-ymUGKRaTWSlw4sZDcFEDrIMetV7ov-On0m5K4rR-g&oe=6A8DDBF0",
+    "canonical_url": "https://www.instagram.com/dktoyz/",
+    "page_title": "Kids Toys by Priyanka Karuppannan (@dktoyz) • Instagram photos and videos",
+    "page_description": "82K Followers, 549 Following, 1,513 Posts - Kids Toys by Priyanka Karuppannan (@dktoyz) on Instagram: \"10k + happy 😃 kids 👶 \n🎒Back to School Essentials 🍴\n🏎️Remote Control Toys 🚔\n🛍️ RETURN GIFTS 🎁\n🌍 Worldwide Delivery ✈️\nResellers are Welcome 🤗\"",
+    "html_file": "scraped_page.json"
+  },
+  "account": {
+    "username": "dktoyz",
+    "full_name": "Kids Toys by Priyanka Karuppannan",
+    "biography": "10k + happy 😃 kids 👶 \n🎒Back to School Essentials 🍴\n🏎️Remote Control Toys 🚔\n🛍️ RETURN GIFTS 🎁\n🌍 Worldwide Delivery ✈️\nResellers are Welcome 🤗",
+    "followers": "82K",
+    "following": "549",
+    "posts_count": "1,513",
+    "is_verified": null,
+    "is_business_account": null,
+    "is_professional_account": null,
+    "category": null,
+    "business_category": null,
+    "external_url": null,
+    "bio_links": null,
+    "business_address": null,
+    "business_email": null,
+    "business_phone": null,
+    "profile_picture": "https://scontent-maa5-1.cdninstagram.com/v/t51.2885-19/465130897_539647828796240_4374674146704115634_n.jpg?stp=dst-jpg_s100x100_tt6&_nc_cat=104&ccb=7-5&_nc_sid=bf7eb4&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=aH_zawADxwcQ7kNvwHIzCF4&_nc_oc=AdplrPkq5ze2K2YKdoaODF7MrU2MeakidT-CN7l1gLEEahelI92Xi42o5Fe_eLooTYo&_nc_zt=24&_nc_ht=scontent-maa5-1.cdninstagram.com&_nc_ss=7e60f&oh=00_AQGt-ymUGKRaTWSlw4sZDcFEDrIMetV7ov-On0m5K4rR-g&oe=6A8DDBF0"
+  },
+  "content_summary": {
+    "posts_scraped": 0,
+    "reels_scraped": 0,
+    "total_content_scraped": 0
+  },
+  "overall_views": {
+    "total_reel_views": 0,
+    "total_post_views": 0,
+    "total_scraped_views": 0,
+    "average_reel_views": 0,
+    "median_reel_views": 0,
+    "average_post_views": 0,
+    "median_post_views": 0,
+    "whole_account_lifetime_views": null,
+    "note": "Values are calculated only from content returned by the collector. They are not private account-level analytics."
+  },
+  "engagement": {
+    "total_post_likes": 0,
+    "total_post_comments": 0,
+    "total_reel_likes": 0,
+    "total_reel_comments": 0,
+    "average_post_engagement_percent": 0,
+    "average_reel_engagement_percent": 0
+  },
+  "hashtags": {
+    "total_unique_hashtags": 0,
+    "most_used": []
+  },
+  "audio": {
+    "unique_audio_count": 0,
+    "most_used": []
+  },
+  "locations": {
+    "unique_locations": 0,
+    "most_used": []
+  },
+  "top_content": {
+    "reels_by_views": [],
+    "reels_by_likes": [],
+    "reels_by_engagement": [],
+    "posts_by_views": [],
+    "posts_by_likes": [],
+    "posts_by_engagement": []
+  },
+  "posts": [],
+  "reels": [],
+  "analysis_ready_data": {
+    "captions": [],
+    "reel_captions": [],
+    "hashtags": [],
+    "audio": [],
+    "locations": [],
+    "top_reel_view_count": 0,
+    "top_post_view_count": 0
+  },
+  "collection_warning": "Apify collection was unavailable, so public profile metadata is shown instead."
+}
